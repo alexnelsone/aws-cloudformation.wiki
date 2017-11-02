@@ -12,3 +12,8 @@ For example, if you created a CloudFormation template called _codepipeline.yml_,
 
 If all is good with your template, you will get json output showing your Description and any parameters you may have configured.
 
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/validate_template_example_1.png?raw=true)
+
+If validate-template detects an error, it will provide some clues as to where the error is.  In the case below, I changed AWSTemplateFormatVersion in my example template to AWSTemplateVersion:
+
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/validate_template_err_example_1.png?raw=true)
