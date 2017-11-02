@@ -32,3 +32,7 @@ Rather than run all this through a terminal window, we can run this through Ecli
 Now we can run validate-template from within Eclipse by pressing cmd+b.  The output of the command will appear in the console.
 
 ![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/eclipse_validate_template_error.png?raw=true)
+
+If the template validates successfully, the json output will appear.
+
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/eclipse_validate_template_success.png?raw=true)
