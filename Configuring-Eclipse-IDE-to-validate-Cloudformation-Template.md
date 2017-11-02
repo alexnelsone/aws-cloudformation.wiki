@@ -28,3 +28,7 @@ Rather than run all this through a terminal window, we can run this through Ecli
 ![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/setup_eclipse_3.png?raw=true)
 
 ![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/setup_eclipse_4.png?raw=true)
+
+Now we can run validate-template from within Eclipse by pressing cmd+b.  The output of the command will appear in the console.
+
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/eclipse_validate_template_error.png?raw=true)
