@@ -1,1 +1,1 @@
-This project is used to house AWS CloudFormation Templates.
+This project is used to house AWS CloudFormation Templates to be used to setup skeleton environments for development.  The goal is to eliminate infrastructure setup and get to coding as quickly as possible.
