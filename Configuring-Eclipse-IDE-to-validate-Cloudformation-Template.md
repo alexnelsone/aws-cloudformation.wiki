@@ -16,4 +16,15 @@ If all is good with your template, you will get json output showing your Descrip
 
 If validate-template detects an error, it will provide some clues as to where the error is.  In the case below, I changed AWSTemplateFormatVersion in my example template to AWSTemplateVersion:
 
-![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/validate_template_err_example_1.png?raw=true)
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/validate_template_err_example_1.png)
+
+
+Rather than run all this through a terminal window, we can run this through Eclipse by defining a custom build process.
+
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/setup_eclipse_1.png?raw=true)
+
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/setup_eclipse_2.png?raw=true)
+
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/setup_eclipse_3.png?raw=true)
+
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/setup_eclipse_4.png?raw=true)
