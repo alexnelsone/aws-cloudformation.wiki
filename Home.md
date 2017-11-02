@@ -1,1 +1,4 @@
 This project is used to house AWS CloudFormation Templates to be used to setup skeleton environments for development.  The goal is to eliminate infrastructure setup and get to coding as quickly as possible.  These templates are setup for use for one account scenarios.  In other words, if you are running multiple accounts and doing cross-account deployments, these templates probably won't help much.  They are designed to build duplicate stacks, side-by-side.
+
+Another thing it attempts to do is create a 'clean' s3 bucket list and use CodePipeline to deploy all the resources.  The deployment should be a fairly hands-off process.   The only manual process is creating the initial s3 bucket for housing templates.  After that, all cloudformation templates are copied to that s3 bucket location where they will be picked up for deployment.
+
