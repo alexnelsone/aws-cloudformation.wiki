@@ -9,3 +9,10 @@ We're going to want to add the usual policies and such to it that we would be wi
 
 1) Deny unencrypted upload of objects
 2) Restrict to IPs within subnet or Company subnets
+3) Log API events to CloudTrail
+
+Eventually, we're only going to want programmatic access to this bucket.  Meaning, when we check a CloudFormation to our repository, we want the file to automatically be dropped in this bucket.
+
+## Step 1) Create CloudTrail Trail
+
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/create_cloudtrail_trail_1.png?raw=true)
