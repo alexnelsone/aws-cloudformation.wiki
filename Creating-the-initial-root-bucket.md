@@ -25,9 +25,7 @@ Eventually, we're only going to want programmatic access to this bucket.  Meanin
 ![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/create_root_s3_4.png?raw=true)
 ![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/create_root_s3_5.png?raw=true)
 ![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/create_root_s3_6.png?raw=true)
-![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/create_root_s3_7.png?raw=true)
-![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/create_root_s3_8.png?raw=true)
-
+### Apply the following policy to the bucket:
 {
     "Version": "2012-10-17",
     "Id": "Policy1509670667426",
@@ -58,3 +56,6 @@ Eventually, we're only going to want programmatic access to this bucket.  Meanin
         }
     ]
 }
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/create_root_s3_7.png?raw=true)
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/create_root_s3_8.png?raw=true)
+
