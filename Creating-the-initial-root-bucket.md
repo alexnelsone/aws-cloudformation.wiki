@@ -4,3 +4,8 @@ Since most things in AWS start with an S3 bucket, we're going to create a bucket
 
 
 We'll create a bucket using the format _resourceID_-dev-root-_region_.  This way as we create more buckets, they can be sorted by name, keeping any other buckets owned by that resource together.
+
+We're going to want to add the usual policies and such to it that we would be with CloudFormation such as:
+
+1) Deny unencrypted upload of objects
+2) Restrict to IPs within subnet or Company subnets
