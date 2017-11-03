@@ -19,40 +19,42 @@ Eventually, we're only going to want programmatic access to this bucket.  Meanin
 
 ## Step 2) Create Root Bucket
 
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/create_root_s3_1.png?raw=true)
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/create_root_s3_2.png?raw=true)
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/create_root_s3_3.png?raw=true)
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/create_root_s3_4.png?raw=true)
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/create_root_s3_5.png?raw=true)
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/create_root_s3_6.png?raw=true)
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/create_root_s3_7.png?raw=true)
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/create_root_s3_8.png?raw=true)
 
-
-
-`{`
-  `"Id": "Policy1509670667426",`
-  `"Version": "2012-10-17",`
-  `"Statement": [`
-    `{`
-      `"Sid": "Deny any action with no ssl",`
-      `"Principal": "*",`
-      `"Action": "s3:*",`
-      `"Effect": "Deny",`
-      `"Resource": "arn:aws:s3:::nelsone-dev-root-us-west-2/*",`
-      `"Condition": {`
-        `"Bool": {`
-          `"aws:SecureTransport": "false"`
-        `}`
-      `}`
-      
-    `},`
-    `{`
-      `"Sid": "Deny unencrypted upload",`
-      `"Principal": "*",`
-      `"Action": [`
-        `"s3:PutObject"`
-      `],`
-      `"Effect": "Deny",`
-      `"Resource": "arn:aws:s3:::nelsone-dev-root-us-west-2/*",`
-      `"Condition": {`
-        `"StringNotEquals": {`
-          `"s3:x-amz-server-side-encryption": "AES256"`
-        `}`
-      `}`
-      
-    `}`
-  `]`
-`}`
+{
+    "Version": "2012-10-17",
+    "Id": "Policy1509670667426",
+    "Statement": [
+        {
+            "Sid": "Deny any action with no ssl",
+            "Effect": "Deny",
+            "Principal": "*",
+            "Action": "s3:*",
+            "Resource": "arn:aws:s3:::nelsone-dev-root-us-west-2/*",
+            "Condition": {
+                "Bool": {
+                    "aws:SecureTransport": "false"
+                }
+            }
+        },
+        {
+            "Sid": "Deny unencrypted upload",
+            "Effect": "Deny",
+            "Principal": "*",
+            "Action": "s3:PutObject",
+            "Resource": "arn:aws:s3:::nelsone-dev-root-us-west-2/*",
+            "Condition": {
+                "StringNotEquals": {
+                    "s3:x-amz-server-side-encryption": "AES256"
+                }
+            }
+        }
+    ]
+}
