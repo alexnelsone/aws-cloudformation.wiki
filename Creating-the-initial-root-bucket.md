@@ -1,3 +1,6 @@
-Since most things in AWS start with an S3 bucket, we're going to create a bucket to use as our root repository for deployment stuff.  Initially, it will just house cloudformation templates.  If we don't do this and start by deploying a CloudFormation template first that creates this bucket, AWS will create a bucket for us.  We don't want this as it won't be easily identifiable by name.  We want to quickly associate resources with the owner.
+Since most things in AWS start with an S3 bucket, we're going to create a bucket to use as our root repository for deployment stuff.  Initially, it will just house cloudformation templates.  If we don't do this and start by deploying a CloudFormation template first, AWS will create a bucket for us similar to the one below.  We don't want this as it won't be easily identifiable by name.  We want to quickly associate resources with the owner.
 
-We'll create bucket using the format _resourceID_-dev-root-_region_.  This way as we create more buckets, they can be sorted by name, keeping any other buckets owned by that resource together.
+![](https://github.com/alexnelsone/aws-cloudformation/blob/master/images/s3_bucket_cloudformation.png?raw=true)
+
+
+We'll create a bucket using the format _resourceID_-dev-root-_region_.  This way as we create more buckets, they can be sorted by name, keeping any other buckets owned by that resource together.
