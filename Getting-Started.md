@@ -1,0 +1,1 @@
+The first thing we will want to do is create a Key Pair
