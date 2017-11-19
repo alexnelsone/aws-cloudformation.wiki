@@ -5,3 +5,8 @@ One small caveat to automation is that it has to begin with something manual. So
 ## Step 2
 
 Upload the codepipeline cloudformation template to the newly created bucket.
+
+## Step 3
+
+Go to the CloudFormation console and create a new stack and specify the URL of the template.
+
