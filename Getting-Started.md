@@ -1,1 +1,7 @@
-Step 1
+## Step 1
+
+One small caveat to automation is that it has to begin with something manual. So the first thing we need to do is create a bucket that will house our initial CloudFormation templates. We setup a bucket to upload our cloudformation and when we deploy it, point to the template file uploaded to that bucket.
+
+## Step 2
+
+Upload the codepipeline cloudformation template to the newly created bucket.
